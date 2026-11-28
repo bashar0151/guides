@@ -25,6 +25,5 @@ yarn-error.log*
 .vercel
 next-env.d.ts
 .env
-
-src/generated/
-content/docs/changelog.mdx
+.docusaurus/
+.docusaurus/
