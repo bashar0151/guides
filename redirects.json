@@ -6,22 +6,22 @@
   },
   {
     "source": "/eclipse/featureslist/Library%20&%20Organisation",
-    "destination": "/eclipse/featureslist/Library-and-Organisation",
+    "destination": "/eclipse/Library-and-Organisation",
     "permanent": true
   },
   {
     "source": "/eclipse/featureslist/playback%20&%20Experience",
-    "destination": "/eclipse/featureslist/playback-and-Experience",
+    "destination": "/eclipse/playback-and-Experience",
     "permanent": true
   },
   {
     "source": "/eclipse/setup-guide/Andriod",
-    "destination": "/eclipse/setup-guide/Android",
+    "destination": "/eclipse/setup-guide",
     "permanent": true
   },
   {
     "source": "/eclipse/setup-guide/external-server-intergration",
-    "destination": "/eclipse/setup-guide/external-server-integration",
+    "destination": "/eclipse/setup-guide",
     "permanent": true
   },
   {

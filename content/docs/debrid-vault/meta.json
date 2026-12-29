@@ -2,10 +2,14 @@
   "title": "Debrid Vault",
   "pages": [
     "index",
-    "music",
+    "whats-new",
     "setup-guide",
+    "music",
+    "nebula",
     "movies-shows",
-    "unofficial-android-auto-setup",
+    "books-comics-games",
+    "downloads",
+    "analytics",
     "frequently-asked-questions"
   ]
 }

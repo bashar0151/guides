@@ -44,7 +44,7 @@ To install custom or third-party add-ons via manifest URL:
   </Step>
   <Step>
     ### Select Cloud
-    Choose **Cloud** as your connection type.
+    Choose **Cloud** as your connection type. Some versions show **Addon** instead.
   </Step>
   <Step>
     ### Paste and Connect
@@ -85,22 +85,30 @@ Manifest URLs are meant to be copied into Eclipse, not opened in a browser. Long
 | Add-on Name | Category / Requirements | Description | Manifest / Link | Support |
 | :--- | :--- | :--- | :--- | :--- |
 | **Aero** | TorBox (Requires a TorBox Subscription) | Ultra-fast, free add-on with a massive multi-region catalogue. Engineered to achieve playback within 4 seconds for cached and uncached tracks. Requires debrid. | [Manifest URL](https://aero.pandoric.dpdns.org/) | [Discord](https://discord.com/channels/1435540472360599606/1570863128437063792) |
-| **Nebula** | TorBox (Requires a TorBox Subscription) | Replacement for the old vault add-on. Links to your TorBox account to help build your library and automatically airlocks tracks if they are not already cached. | [Manifest URL](https://nebula.eclipsemusic.app/) | [Discord](https://discord.com/channels/1435540472360599606/1489134103021486161) |
-| **Nullbeat** | TorBox (Requires a TorBox Subscription) | TorBox-backed integration supporting high-speed streaming and airlocking backup routines. | [Manifest URL](https://nullbeat.thevolecitor.qzz.io/) | [Discord](https://discord.com/channels/1435540472360599606/1544073547008315432) |
+| **Nebula** | TorBox (Requires a TorBox Subscription) | **New sign-ups were closed on 29 December 2026.** Places open in batches, and existing setups keep working. Replacement for the old vault add-on. Links to your TorBox account to help build your library and automatically airlocks tracks if they are not already cached. | [Manifest URL](https://nebula.eclipsemusic.app/) | [Discord](https://discord.com/channels/1435540472360599606/1489134103021486161) |
+| **Nullbeat** | TorBox (Requires a TorBox Subscription) | Hi-Res FLAC and Dolby Atmos music through your TorBox account. The first play of a track can take 15 to 20 seconds. | [Manifest URL](https://nullbeat.thevolecitor.qzz.io/) | [Discord](https://discord.com/channels/1435540472360599606/1544073547008315432) |
 | **Internet Archive** | Free Catalog | Search and stream music, live concerts, audiobooks, old-time radio, and podcasts from archive.org. Prefers lossless FLAC/WAV. | [Manifest URL](https://internetarchive.rickyaddons.dpdns.org/) | No dedicated support |
 | **Deez (Ricky)** | Personal ARL | Full-quality Deezer streaming inside Eclipse using your own private ARL token and account, tuned to your maximum entitled quality. | [Manifest URL](https://deezer.rickyaddons.dpdns.org/) | [Discord](https://discord.com/channels/1435540472360599606/1488648076397645900) |
-| **UltraMax** | Sandbox / Info | Sandbox integration featuring custom configurations and extended media options. | [Link](https://ultramax.vip/eclipse-info.html) | [Discord](https://discord.com/channels/1435540472360599606/1533884788744786073) |
+| **UltraMax** | Personal ARL | Unofficial Deezer add-on. Streams at the highest quality your own Deezer account allows, with synced lyrics. | [Link](https://ultramax.vip/eclipse-info.html) | [Discord](https://discord.com/channels/1435540472360599606/1533884788744786073) |
 | **Tido** | Ricky Addons | Community-maintained music source catalog. | [Manifest URL](https://tido.tido.tido.rickyaddons.dpdns.org/) | [Discord](https://discord.com/channels/1435540472360599606/1488648076397645900) |
 | **Unreleased Grid** | Community Grid | Community catalog indexing unreleased tracks, alternate mixes, and custom studio sessions. | [Manifest URL](https://artistgrid-eclipse-addon.eclipse-artistgrid-addon.workers.dev/manifest.json) | No dedicated support |
-| **iOS YouTube Music** | Doc Addon | YouTube Music integration tailored for iOS environments. | [Manifest URL](https://ytm.eclipsemusic.app/) | [Discord](https://discord.com/channels/1435540472360599606/1489134103021486161) |
-| **SoundCloud** | Doc Addon | Official SoundCloud catalogue integration by Doc. | [Manifest URL](https://sc.eclipsemusic.app/) | [Discord](https://discord.com/channels/1435540472360599606/1489134103021486161) |
+| **iOS YouTube Music** | Doc Addon | Connects your own YouTube Music account. Setup is advanced: you need an Apple device and a proxy tool. | [Manifest URL](https://ytm.eclipsemusic.app/) | [Discord](https://discord.com/channels/1435540472360599606/1489134103021486161) |
+| **SoundCloud** | Doc Addon | Search and stream SoundCloud. Made by Doc, and no SoundCloud account is needed. | [Manifest URL](https://sc.eclipsemusic.app/) | [Discord](https://discord.com/channels/1435540472360599606/1489134103021486161) |
+
+<Callout type="warn" title="Keep your tokens private">
+Some add-ons ask for an **ARL**, **API key** or **refresh token**. These work like a password for your account. Only paste them into add-ons you trust, and never share them. Using them outside the official apps may also break that service's terms.
+</Callout>
+
+<Callout type="info" title="Looking for the Nebula tab?">
+Debrid Vault also has a **Nebula tab** for TorBox users. It works in your browser and is separate from the add-on. See the [Nebula guide](/debrid-vault/nebula).
+</Callout>
 
 ---
 
 <Callout type="warn" title="Important Note on TorBox Airlocking (Aero, Nebula, & Nullbeat)">
 You might hesitate to use airlocking or clear files out of fear that it will break your setup, but please keep the following in mind:
 
-* **Storage Capacity:** Even on an Essential plan with lossless tracks, it takes roughly **10,000 different tracks** to fill your airlock storage (scaling up to 17k on Standard and 34k on Pro).
+* **Storage Capacity:** Even on an Essential plan with lossless tracks, it takes roughly **10,000 different tracks** to fill your airlock storage (scaling up to 17k on Standard and 34k on Pro). See the [AirLock limits](/debrid#torbox-airlock).
 * **What happens when full?** Nothing breaks. No warnings or errors appear. TorBox and your add-ons will continue to function normally. The only restriction is that new airlocks are blocked, but you can still play new songs seamlessly. 
 * **Our Recommendation:** Please do not delete airlocked tracks or clear files from your account. Deleting them makes your experience worse, not better!
 </Callout>

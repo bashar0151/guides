@@ -1,39 +1,68 @@
 ---
 title: "Movies & Shows"
+description: "Manage, search and play movies and TV in Debrid Vault."
 ---
-## Library
-| Description | Preview |
+
+This section is called **Movies & TV** in the sidebar. It has four tabs:
+
+| Tab | What it's for |
 | :--- | :--- |
-| With **Debrid Vault**, you can manage and play video media files stored in your Debrid provider's dashboard directly through the web. | <img src="/img/debrid-vault/setup-guide/movies-showes/MTL.png" width="100%" alt="Library Preview" /> |
+| **Discover** | Trending titles, and browsing by genre |
+| **Your video** | Continue watching, recommendations and watchlists |
+| **Library** | Video files stored with your debrid provider |
+| **Stremio** | Titles you have sent to Stremio |
+
+## Discover and search
+
+Switch between **Movies** and **TV Shows**, or use the search box at the top right to find a title or person.
+
+<img src="/img/debrid-vault/redesign/movies-discover.webp" alt="The Discover tab, with a featured film and a row of trending movies" width="100%" />
+
+## Watchlists
+
+Choose **Watchlists** in the sidebar, or go to **Your video > Watchlists**.
+
+1. Choose **New watchlist**.
+2. Search for a movie or show.
+3. Add it to your list.
+
+<img src="/img/debrid-vault/redesign/watchlists.webp" alt="The Watchlists page with the New watchlist button" width="100%" />
+
+## Add your own files
+
+Have a link or hash? See [Downloads](/debrid-vault/downloads).
 
 ---
 
-## Search
-| Description | Preview |
-| :--- | :--- |
-| Use the intuitive UI to find TV shows and movies quickly. Search and play your favorites without ever leaving **Debrid Vault**. | <img src="/img/debrid-vault/setup-guide/movies-showes/MTLSearch.png" width="100%" /> <br/> <img src="/img/debrid-vault/setup-guide/movies-showes/MTS2.png" width="100%" style={{marginTop: '10px'}} /> <br/> <img src="/img/debrid-vault/setup-guide/movies-showes/MTLS3.png" width="100%" style={{marginTop: '10px'}} /> |
+## Find more versions with Stremio add-ons
+
+You can use your Stremio add-ons to get more search results for movies and shows. This helps you find an exact version of a file, which is handy if you run a **Plex server**.
+
+1. Open **Settings > Indexers**.
+2. Find **Stremio Addons** and choose **Add**.
+3. Add your add-on.
+
+<img src="/img/debrid-vault/redesign/settings-indexers.webp" alt="The Indexers tab in Settings, with Stremio Addons near the bottom" width="100%" />
 
 ---
 
-## Indexing & Addons
-| Feature Details | Configuration |
-| :--- | :--- |
-| You can configure **Stremio addons** in the indexer section. This allows you to search for movies and shows using your Stremio addons for even more indexing. | <img src="/img/debrid-vault/setup-guide/movies-showes/stremio_settings.png" width="100%" /> |
-| This is particularly helpful for finding the exact version of a file, especially for users managing **Plex servers**. | <img src="/img/debrid-vault/setup-guide/movies-showes/stremio_show.png" width="100%" /> |
+## Send to Stremio [#stremio-cast-addon-integration]
 
----
+You can send movies and shows from Debrid Vault to Stremio.
 
-## Stremio Cast Addon Integration
-| Feature Details | Configuration |
-| :--- | :--- |
-| **Send to Stremio:** Navigate to **Settings > Integrations > Generate Token** to create a unique DV Manifest URL already linked to your Debrid. Once installed in Stremio, a **TV Icon** will appear next to movies/shows to cast them directly. | <img src="/img/debrid-vault/setup-guide/movies-showes/stremio_plugin.png" width="100%" /> |
-| **Management & Support:** Manage or remove casted items via the **Stremio tab** on the **Video page**. Supports **Usenet and Web downloads** (via TorBox) with proper indexers. | **New Feature:** Use the Stremio tab to track all active streams. |
-| **Custom Catalogs (Optional):** Create lists inside DV to have them populate in Stremio as separate catalogs. If no lists are created, it defaults to **My Movie** or **My Shows**. | <video src="/img/debrid-vault/setup-guide/movies-showes/stremiocast.mp4" controls width="100%"></video> |
+1. Open **Settings > Integrations**.
+2. Under **Stremio**, choose **Generate Token**. This makes your own add-on link, tied to your debrid account.
+3. Add that link in Stremio.
+4. Back in Debrid Vault, use the **TV icon** next to a movie or show to send it.
 
----
+<img src="/img/debrid-vault/redesign/settings-integrations.webp" alt="The Integrations tab in Settings, with the Stremio Generate Token button" width="100%" />
 
-<Callout type="info">
+**Manage what you've sent:** go to **Movies & TV > Stremio** to see or remove titles.
 
-The other pages that are not music are on the backburner and still in "alpha," so don't expect much there yet. The current focus is to refine music as much as possible.
+**Usenet and web downloads:** these work too, if you use TorBox and have the right indexers.
 
+**Your own lists:** lists you make in Debrid Vault show up in Stremio as separate catalogs. Without any, titles go to **My Movie** or **My Shows**.
+
+<Callout type="warn" title="Keep your add-on link private">
+Your link is tied to your debrid account. Don't share it.
 </Callout>
