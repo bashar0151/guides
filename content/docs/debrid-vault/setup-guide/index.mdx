@@ -4,7 +4,7 @@ description: "Open Debrid Vault, connect your debrid service and add more search
 ---
 This guide helps you open Debrid Vault (DV), connect your debrid service and set up the settings page.
 
-<Callout type="info" title="Some screenshots are older">
+<Callout type="info" title="Updated for the new design">
 Debrid Vault was redesigned in December 2026. Pictures marked "older design" may not match what you see. For a map of the new layout, see [What's New](/debrid-vault/whats-new).
 </Callout>
 
@@ -16,10 +16,7 @@ Go to [debridvault.elfhosted.com](https://debridvault.elfhosted.com/). You can s
 
 **Using it as a guest** lets you try DV without an account. To sign in later, choose **Sign in** at the top right.
 
-*Older design:*
-
-
-![](/img/debrid-vault/setup-guide/image-1766927666952.png)
+![The Debrid Vault sign in page, with Google, Discord, email and guest options](/img/debrid-vault/redesign/sign-in.webp)
 
 
 ## Debrid Vault Dashboard Home page
@@ -36,18 +33,19 @@ Debrid Vault needs an API key to see your files. An API key is like a password f
    - [TorBox API key](https://torbox.app/settings?section=account)
    - [Real-Debrid API key](https://real-debrid.com/devices)
    - [Premiumize API key](https://www.premiumize.me/account)
-2. In Debrid Vault, choose **Connect** at the top, or **Connect a service** at the bottom of the sidebar.
-3. Pick your provider and add the key.
+2. In Debrid Vault, open **Settings**, then the **Services** tab.
+3. Find your provider and choose **Configure**.
+4. Paste your key and choose **Save**.
+
+![The Services tab in Settings, with a box to paste a TorBox API key](/img/debrid-vault/redesign/settings-services.webp)
 
 When it works, your service appears under **Services** in the sidebar.
 
-**Using more than one service?** One of them is your **Primary**. It has a "Primary" label under **Services**. The redesign made it easier to choose between TorBox and Real-Debrid.
+**Using more than one service?** One of them is your **Primary**. New magnet links go there by default. You can change it under **Primary service** in the same tab.
 
 ## Settings
 
-Open **Settings** under **Manage** in the sidebar, or go straight to the [settings page](https://debridvault.elfhosted.com/settings). It is where you manage indexers, integrations and your account.
-
-The pictures in this section show the older design.
+Open **Settings** under **Manage** in the sidebar, or go straight to the [settings page](https://debridvault.elfhosted.com/settings). It has four tabs: **Services**, **Indexers**, **Integrations** and **Account**. The Debrid Vault version is at the bottom of the page.
 
 
 ### Indexers
@@ -56,12 +54,14 @@ This section lets you add additional sources to get more results for harder-to-f
 
 To get more music results, I recommend linking a [RuTracker](https://rutracker.org/forum/login.php) account and log in on DV. The site is in Russian, so just use the browser translator. This will give you a lot more results, especially for well-known songs.
 
-In settings there are also more indexers users can apply such as Jackett, Prowlarr, Torznab and Newznab. These give you more results, and they work across all the collections.
+In settings there are also more indexers users can apply such as Jackett, Prowlarr, Torznab and Newznab. These give you more results, and they work across all the collections. **Stremio Addons** are only for movies and shows.
 
 
 TorBox has some extra features. If you are a TorBox Pro user, you can utilize Usenet and gain access to a lot more music content. My personal recommendations are DrunkenSlug and SceneNZBs. These can be set up in the Newznab indexer once you have accounts. 
 
-![](/img/debrid-vault/setup-guide/image-1766932954004.png)
+![The Indexers tab in Settings](/img/debrid-vault/redesign/settings-indexers.webp)
+
+This picture was taken as a guest with no service connected. You may see more options, such as Newznab, once yours is connected.
 
 <Callout type="info">
 
@@ -77,7 +77,11 @@ To fill in the gaps on music that is difficult to find, TorBox users can use the
 
 ### Integrations
 
-This section lets you connect your Debrid Vault with third-party apps to enhance your experience. 
+This section lets you connect your Debrid Vault with third-party apps.
+
+- **Audiobookshelf:** adds your own library to book and audiobook searches. The connection is saved only in the browser you're using.
+- **Stremio:** choose **Generate Token** to make your own Stremio add-on. See [Movies & Shows](/debrid-vault/movies-shows#stremio-cast-addon-integration).
+- **Last.fm:** tracks what you listen to. Sign in to Debrid Vault to connect accounts like this.
 
 <Callout type="info">
 
@@ -85,12 +89,14 @@ When you listen to a song, Last.fm scrobbles the song by recording the song's ti
 
 </Callout>
 
-![](/img/debrid-vault/setup-guide/image-1766933075950.png)
+![The Integrations tab in Settings, showing Audiobookshelf and Stremio](/img/debrid-vault/redesign/settings-integrations.webp)
 
 
 ### Account
 
-This section lets you edit/delete your account profile credentials, customise your homepage and Default Metadata Provider.
+Sign in to use this tab. It lets you edit or delete your account, and choose your home page and default metadata provider.
+
+*Older design:*
 
 ![](/img/debrid-vault/setup-guide/image-1766934295155.png)
 ![](/img/debrid-vault/setup-guide/image-1766934404296.png)
