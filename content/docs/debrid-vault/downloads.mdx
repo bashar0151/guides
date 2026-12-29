@@ -1,0 +1,93 @@
+---
+title: "Downloads"
+description: "Manage your debrid library and add new files, all inside Debrid Vault."
+---
+
+import { Step, Steps } from 'fumadocs-ui/components/steps';
+
+The **Downloads** page connects to your debrid provider. You can manage your library, add new files and get your media through your own account, without leaving Debrid Vault.
+
+You'll find it near the top of the sidebar. Connect a service first, or the page will be empty. See the [Setup Guide](/debrid-vault/setup-guide#connect-your-debrid-service).
+
+<img src="/img/debrid-vault/redesign/downloads.webp" alt="The Downloads page with a TorBox account connected. File names are hidden." width="100%" />
+
+*File names are hidden in this picture.*
+
+## Manage your files
+
+The pictures here use TorBox. Other providers may show fewer options.
+
+| Tool | What it does |
+| :--- | :--- |
+| **All downloads** | Shows everything in your account |
+| **Active** | Shows downloads that are still running |
+| **Cached** | Shows files that are ready to use |
+| **AirLock** | Shows files you have locked so they don't expire |
+| **Queue** | Shows downloads waiting to start |
+| **Tags** | Shows your files by tag |
+| **All types** menu | Narrows the list by type |
+| **Search box** | Finds a file by name |
+
+Each file also has its own buttons on the right:
+
+- **Pencil:** edit the item.
+- **Tag:** add a tag, to keep things organised.
+- **AirLock:** keep the file in TorBox's permanent storage. See [TorBox AirLock](/debrid#torbox-airlock).
+
+---
+
+## Add a file
+
+<Steps>
+  <Step>
+    ### Open the box
+    Choose **Add file** on the Downloads page, or **Add to vault** at the top of any page.
+  </Step>
+  <Step>
+    ### Paste your source
+    Paste a link or hash, or choose **Or upload an NZB**. The table below shows what works.
+  </Step>
+  <Step>
+    ### Pick a collection
+    Leave it on **Other (auto-detect)**, or choose Movies & TV, Music, Books, Audiobooks, Comics or Games.
+  </Step>
+  <Step>
+    ### Check the options
+    - **Queue for later:** adds it to your queue.
+    - **Cached only:** only adds it if it is already cached.
+  </Step>
+  <Step>
+    ### Add it
+    Choose the button at the bottom, such as **Add to TorBox**.
+  </Step>
+</Steps>
+
+<img src="/img/debrid-vault/redesign/add-to-vault.webp" alt="The Add to vault box, with a source box, a collection menu and two options" width="420" style={{ margin: '0 auto' }} />
+
+## What can I paste?
+
+| Source | What it is | Where it goes |
+| :--- | :--- | :--- |
+| **Magnet link** | A link that starts with `magnet:` | Your primary service |
+| **Info hash** | The long code that identifies a torrent | Your primary service |
+| **Web link** | A link from a file host or website | TorBox only |
+| **NZB link or file** | A file used for Usenet downloads | TorBox only, and you need the **Pro** plan |
+
+Your **primary service** is set in **Settings > Services**.
+
+---
+
+## Which file hosts work?
+
+File hosts are websites that store files for people to download. TorBox can fetch many of them for you.
+
+- **Check the list first:** [TorBox supported hosts](https://torbox.app/hosters). It shows the popular ones, and any limits.
+- **Not on the list?** Try the link anyway. TorBox will tell you if it can't be used.
+- **You need a paid plan.** Web links don't work on the free plan.
+- **There is a size limit** of 100 GB for each web download.
+
+Some hosts are known not to work. TorBox lists them in its [hosters article](https://support.torbox.app/en/articles/9837721-debrid-hosters). Checked on 29 December 2026.
+
+<Callout type="info" title="Only add what you're allowed to">
+You are responsible for what you download. Follow the law where you live, and your provider's rules.
+</Callout>
