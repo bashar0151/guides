@@ -1,6 +1,7 @@
 import { createGetUrl } from 'fumadocs-core/source';
 
 export const appName = 'Bashar Wiki';
+export const siteUrl = 'https://bashar.wiki';
 export const docsRoute = '/';
 export const docsImageRoute = '/og/docs';
 
