@@ -2,6 +2,11 @@
 @import 'fumadocs-ui/css/neutral.css';
 @import 'fumadocs-ui/css/preset.css';
 
+/* Darker grey for light mode, so small text is easy to read (WCAG AA). Dark mode keeps its own colour. */
+@theme {
+  --color-fd-muted-foreground: hsl(0, 0%, 36%);
+}
+
 html {
   scrollbar-gutter: stable;
 }
