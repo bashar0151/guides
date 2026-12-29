@@ -114,6 +114,8 @@ export async function generateMetadata(props: PageProps<'/[[...slug]]'>): Promis
   return {
     title: page.data.title,
     description: page.data.description,
+    // The site also answers on www, so tell search engines which address is the main one.
+    alternates: { canonical: page.url },
     openGraph: {
       images: getPageImageUrl(page).url,
     },

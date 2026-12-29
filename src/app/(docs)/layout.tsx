@@ -15,7 +15,7 @@ export default function Layout({ children }: LayoutProps<'/'>) {
               href="https://ko-fi.com/bashar0151" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="flex items-center justify-center gap-2 rounded-md bg-amber-500 px-3 py-2 text-xs font-semibold text-white shadow hover:bg-amber-600 transition-colors w-full"
+              className="flex items-center justify-center gap-2 rounded-md bg-amber-500 px-3 py-2 text-xs font-semibold text-black shadow hover:bg-amber-600 transition-colors w-full"
             >
               ☕ Buy Me a Coffee
             </a>
