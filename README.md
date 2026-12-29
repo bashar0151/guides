@@ -1,3 +1,5 @@
+> ⚠️ **Archived and deprecated.** This is the old version of the wiki, kept for reference only. It is no longer updated. The current guides are at https://bashar.wiki
+
 # Website
 
 This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.

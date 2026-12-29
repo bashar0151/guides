@@ -70,7 +70,7 @@ This section lets you connect your Debrid Vault with third-party apps to enhance
 When you listen to a song, Last.fm scrobbles the song by recording the song's title, its artist, its genre, and when you listened to it. All this information gets saved to your account, and Last.fm uses it to both generate lists of your favourite songs (both recently and of all-time) and recommend you new ones.  
 :::
 
-![](/img/debrid-vault/setup-guide/image-1766933075950.png)
+*(Old picture removed)*
 ![](/img/debrid-vault/setup-guide/pllexuiupdatesongs.png)
 ![](/img/debrid-vault/setup-guide/pllexuiupdatealbums.png)
 ![](/img/debrid-vault/setup-guide/pllexuiupdateartitsts.png)
@@ -82,7 +82,7 @@ When you listen to a song, Last.fm scrobbles the song by recording the song's ti
 
 This section lets you edit/delete your account profile credentials, customise your homepage and Default Metadata Provider.
 
-![](/img/debrid-vault/setup-guide/image-1766934295155.png)
+*(Old picture removed)*
 ![](/img/debrid-vault/setup-guide/image-1766934404296.png)
 
 :::note

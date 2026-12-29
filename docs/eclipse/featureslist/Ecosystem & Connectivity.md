@@ -26,12 +26,7 @@ We are currently working on a video demonstration. When added, it will look like
 Take your music on the road with **CarPlay integration**. Supports native controls, Siri, and a simplified UI for safe driving.
 
 <div style={{ textAlign: 'center' }}>
-  <img 
-    src="/img/eclipse/features/carpaly.jpg" 
-    alt="CarPlay Showcase" 
-    width="500" 
-    style={{ borderRadius: '12px', boxShadow: '0 4px 12px rgba(0,0,0,0.15)' }} 
-  />
+  <em>(Old picture removed)</em>
   <p><small><i>Eclipse CarPlay Interface</i></small></p>
 </div>
 
